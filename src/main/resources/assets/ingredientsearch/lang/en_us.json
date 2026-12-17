@@ -1,0 +1,7 @@
+{
+  "ingredientsearch.hint": "Search ingredients...",
+  "ingredientsearch.no_results": "No ingredients match",
+  "ingredientsearch.more": "+%s more, scroll to see them",
+  "ingredientsearch.seq": "Seq %s",
+  "ingredientsearch.click_to_jump": "Click to open its page"
+}

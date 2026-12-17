@@ -1,0 +1,22 @@
+# Gradle / build output
+.gradle/
+build/
+run/
+runs/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.launch
+
+# Third-party mod jar (not redistributed; see README)
+libs/*.jar
+
+# OS / local
+.DS_Store
+Thumbs.db
+*.log
+local.properties
+.env

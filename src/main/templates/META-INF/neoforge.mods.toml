@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''
+Adds a search box to LOTMCraft's Ingredient Encyclopedia.
+Search by name, pathway, sequence or where an ingredient is found, then click a result to jump to its page.
+Client-side only: servers don't need it.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="lotmcraft"
+    type="required"
+    versionRange="${lotmcraft_version_range}"
+    ordering="AFTER"
+    side="CLIENT"
